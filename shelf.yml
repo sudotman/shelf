@@ -11,6 +11,7 @@ hear: https://hear.satyam.lol/
 # books/science-fiction/ shows as “Science Fiction”.
 shelves:
   philosophy: Philosophy
+  himalaya: The Himalaya
 
 # Per-book overrides, keyed by id — the book's file name without its extension
 # (books/philosophy/meditations.epub → meditations). Every field is optional:
@@ -48,3 +49,16 @@ books:
     status: read
     rating: 5
     tags: [essays, philosophy, mishra]
+  the-himalayan-districts-of-kooloo-lahoul-and-spiti:
+    title: The Himalayan Districts of Kooloo, Lahoul, and Spiti
+    author: A. F. P. Harcourt
+    year: 1871
+    description: A British officer’s account of Kullu, Lahaul and Spiti. Nirmand is on pages 107–111 and 318–322, with the Parashurama story, the Bhunda, and a note that some of its Brahmins came from Kashmir and others from Kashi.
+    note: Written from a colonial point of view, and it shows.
+    tags: [himalaya, nirmand]
+  narrative-of-a-journey-from-caunpoor-to-the-boorendo-pass-volume-ii:
+    title: Narrative of a Journey from Caunpoor to the Boorendo Pass, Volume II
+    author: [William Lloyd, Alexander Gerard]
+    year: 1840
+    description: Gerard asked to visit Nirmand in August 1820 and was refused. His description of the village, the earliest found so far, is on pages 315–318.
+    tags: [himalaya, nirmand]
