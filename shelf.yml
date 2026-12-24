@@ -62,3 +62,23 @@ books:
     year: 1840
     description: Gerard asked to visit Nirmand in August 1820 and was refused. His description of the village, the earliest found so far, is on pages 315–318.
     tags: [himalaya, nirmand]
+  the-historical-aspect-of-some-himalayan-customs:
+    title: The Historical Aspect of some Himalayan Customs
+    author: H. W. Emerson
+    year: 1921
+    kind: article
+    description: A talk given in December 1920 on the Bhunda rope ride, the Kaika and the child deities of Bushahr. Emerson argued that all three were softened forms of human sacrifice.
+    note: Later scholars disagree about the Bhunda. Read it with Berreman (1961) in mind.
+    tags: [himalaya, nirmand]
+  fairs-and-festivals-of-himachal-pradesh-census-1961:
+    title: Fairs and Festivals of Himachal Pradesh (Census of India 1961)
+    author: Census of India
+    year: 1964
+    description: A village-by-village record of fairs and festivals in the Himachal Pradesh of 1961, which did not yet include Kullu or Kangra. The Bhunda is on pages 229–230 and 273–274.
+    tags: [himalaya, census]
+  fairs-and-festivals-of-punjab-census-1961:
+    title: Fairs and Festivals of Punjab (Census of India 1961)
+    author: Census of India
+    year: 1965
+    description: Covers Kullu and Kangra, which were then in Punjab. Nirmand’s Budhi Diwali, Nirshu and Bhadoji fairs are on pages 352–353.
+    tags: [himalaya, nirmand, census]
